@@ -1,4 +1,5 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <title>Invoice</title>
@@ -258,9 +259,9 @@ thead {
 <div class="no-print" style="margin-top:15px;">
     GST Type:
     <select id="gstType" onchange="calc()">
-        <option value="18">GST 18%</option>
-        <option value="18">CGST + SGST (9%+9%)</option>
-        <option value="18">IGST 18%</option>
+        <option value="5">GST 5%</option>
+        <option value="5">CGST + SGST (2.5%+2.5%)</option>
+        <option value="5">IGST 5%</option>
     </select>
 </div>
     <!-- TOTAL -->
@@ -270,7 +271,7 @@ thead {
             <span id="subtotal">0</span>
         </div>
         <div>
-            <span>GST (18%)</span>
+            <span>GST (5%)</span>
             <span id="gst">0</span>
         </div>
         <div class="final">
